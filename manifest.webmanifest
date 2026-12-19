@@ -1,0 +1,19 @@
+{
+  "name": "Sahtek · صحتك — On mange quoi ?",
+  "short_name": "Sahtek",
+  "description": "Dis ce que tu as au frigo et au placard, Sahtek te propose quoi cuisiner. En français et en arabe.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#C2502E",
+  "theme_color": "#C2502E",
+  "lang": "fr",
+  "categories": ["food", "lifestyle"],
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
